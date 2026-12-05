@@ -328,7 +328,7 @@
 
 <script>
   (function(){
-    var PIXEL_ID = "";
+    var PIXEL_ID = "1175464724890453";
     if (PIXEL_ID) {
       !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
       n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -345,8 +345,15 @@
       var text = utm ? base + ' (origen: ' + utm + ')' : base;
       a.href = 'https://wa.me/593995865586?text=' + encodeURIComponent(text);
       a.addEventListener('click', function(){
-        if (PIXEL_ID && window.fbq) fbq('track', 'Contact');
+        if (PIXEL_ID && window.fbq) {
+          fbq('track', 'Contact');
+          fbq('track', 'Lead', {content_name: 'Organizador esquinero JY-2690', value: 16.99, currency: 'USD'});
+        }
       });
+    });
+    var eb = document.querySelector('.ebook-link');
+    if (eb) eb.addEventListener('click', function(){
+      if (PIXEL_ID && window.fbq) fbq('track', 'ViewContent', {content_name: 'Orden en 7 dias'});
     });
   })();
 </script>
