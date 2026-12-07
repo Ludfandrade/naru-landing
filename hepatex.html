@@ -48,7 +48,7 @@
   .shot{position:relative;border-radius:var(--radius);overflow:hidden;background:#0F3B34;box-shadow:var(--shadow)}
   .shot img{width:100%;aspect-ratio:3/4;object-fit:cover}
   .shot .flag{position:absolute;left:14px;top:14px;background:var(--gold);color:#1a1206;font:700 11.5px/1 system-ui;letter-spacing:.06em;text-transform:uppercase;padding:9px 12px;border-radius:999px}
-  .hero h1{font-size:clamp(33px,4.6vw,54px);margin:14px 0 16px}
+  .hero h1{font-size:clamp(28px,4.6vw,54px);margin:14px 0 16px;overflow-wrap:break-word;hyphens:auto;max-width:100%}
   .hero p.lead{margin:0 0 20px;font-size:18.5px;color:#33443F;max-width:35ch}
   .price{display:flex;align-items:baseline;gap:12px;margin:0 0 4px;flex-wrap:wrap}
   .price strong{font:700 40px/1 system-ui;color:var(--forest)}
@@ -159,6 +159,17 @@
     footer.site{padding-bottom:92px}
     .pain,.ebook{padding:28px 22px}
     .final{padding:34px 22px}
+    .wrap{padding:0 5%}
+    .hero h1{font-size:clamp(26px,7.4vw,34px);letter-spacing:-.01em}
+    .hero p.lead{font-size:16.5px}
+    .price strong{font-size:34px}
+    .cod{padding:18px}
+    .cod .row{grid-template-columns:1fr;gap:0}
+    .cod label{font-size:13.5px}
+    .cod input[type=text],.cod input[type=tel]{font-size:16px}
+    .sec-head h2{font-size:clamp(22px,6vw,28px)}
+    .pain h2,.ebook h2{font-size:clamp(21px,5.6vw,27px)}
+    .sticky .cta{font-size:14px;padding:13px 14px}
   }
   @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
