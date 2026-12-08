@@ -112,22 +112,13 @@
   .step h3{font-size:17.5px;margin-bottom:5px}
   .step p{margin:0;font-size:14.2px;color:var(--muted)}
 
-  .cod{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:var(--shadow);max-width:640px;margin:0 auto}
-  .cod .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .cod label{display:block;font:600 13px/1.3 system-ui;color:#33443F;margin-bottom:14px}
-  .cod input[type=text],.cod input[type=tel]{width:100%;margin-top:6px;padding:12px 13px;border:1px solid var(--line);border-radius:9px;font:400 15.5px/1.2 system-ui;color:var(--ink);background:#fff;transition:border-color .15s ease,box-shadow .15s ease}
-  .cod input[type=text]:focus,.cod input[type=tel]:focus{outline:none;border-color:var(--forest);box-shadow:0 0 0 3px rgba(15,59,52,.13)}
-  .cod input:invalid:not(:placeholder-shown){border-color:#B4634E}
-  .cod .packs{border:0;padding:0;margin:0 0 16px}
-  .cod .packs legend{font:600 13px/1.3 system-ui;color:#33443F;margin-bottom:9px}
-  .cod .opt{display:flex;align-items:center;gap:11px;border:1px solid var(--line);border-radius:11px;padding:13px 15px;margin-bottom:9px;cursor:pointer;transition:border-color .15s ease,background .15s ease}
-  .cod .opt:has(input:checked){border-color:var(--forest);background:rgba(15,59,52,.05)}
-  .cod .opt input{accent-color:var(--forest);width:17px;height:17px;flex:none}
-  .cod .opt span{display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:15px;color:#22332F}
-  .cod .opt em{font-style:normal;font-weight:700;color:var(--forest)}
-  .cod .opt b{font:700 10.5px/1 system-ui;letter-spacing:.05em;text-transform:uppercase;color:#7a5d1c;background:rgba(201,162,75,.28);padding:5px 8px;border-radius:999px}
-  .codnote{margin:11px 0 0;font-size:12.5px;color:var(--muted);text-align:center}
-  @media(max-width:600px){.cod{padding:20px}.cod .row{grid-template-columns:1fr;gap:0}}
+  .wa-panel{max-width:540px;margin:0 auto;display:grid;gap:12px}
+  .wa-btn{width:100%;justify-content:flex-start;text-align:left;padding:18px 22px;gap:14px}
+  .wa-btn svg{width:27px;height:27px;flex:none}
+  .wa-btn .t{display:block;font:600 17px/1.25 system-ui}
+  .wa-btn .s{display:block;font:400 13.5px/1.35 system-ui;opacity:.85;margin-top:3px}
+  .wa-btn.secondary{background:var(--paper);color:var(--forest);border:1.5px solid rgba(15,59,52,.35);box-shadow:none}
+  .wa-note{margin:8px 0 0;text-align:center;font-size:13px;color:var(--muted)}
 
   details.faq{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:0 21px;margin-bottom:11px}
   details.faq summary{cursor:pointer;list-style:none;font:600 16px/1.4 system-ui;padding:18px 0;display:flex;justify-content:space-between;gap:15px;align-items:center}
@@ -164,10 +155,10 @@
     .hero h1{font-size:clamp(26px,7.4vw,34px);letter-spacing:-.01em}
     .hero p.lead{font-size:16.5px}
     .price strong{font-size:34px}
-    .cod{padding:18px}
-    .cod .row{grid-template-columns:1fr;gap:0}
-    .cod label{font-size:13.5px}
-    .cod input[type=text],.cod input[type=tel]{font-size:16px}
+    .wa-btn{padding:16px 18px;gap:12px}
+    .wa-btn .t{font-size:15.5px}
+    .wa-btn .s{font-size:12.8px}
+    .wa-btn svg{width:24px;height:24px}
     .sec-head h2{font-size:clamp(22px,6vw,28px)}
     .pain h2,.ebook h2{font-size:clamp(21px,5.6vw,27px)}
     .sticky .cta{font-size:14px;padding:13px 14px}
@@ -198,8 +189,8 @@
         <div class="price"><strong>$24,99</strong><span>Precio de lanzamiento</span></div>
         <p class="offer">Lleva 2 por $44,99 · ahorras $4,99</p>
         <p class="ship">Envío en Guayaquil · Pagas cuando lo recibes</p>
-        <a class="cta" href="#pedido">Pedir ahora · pago al recibir</a>
-        <p class="micro">Llena tus datos y te confirmamos por WhatsApp.</p>
+        <a class="cta" href="#pedido">Pedir por WhatsApp · pago al recibir</a>
+        <p class="micro">Te confirmamos disponibilidad y entrega por WhatsApp.</p>
         <div class="chips">
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Pago al recibir</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5z"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg>Entrega en Guayaquil</span>
@@ -314,51 +305,21 @@
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">Pedido contra entrega</p>
-        <h2>Pide ahora y paga cuando lo recibas.</h2>
-        <p>Llena tus datos y te confirmamos por WhatsApp. Envío en Guayaquil, sin adelantos.</p>
+        <h2>Pide por WhatsApp y paga al recibir.</h2>
+        <p>Escríbenos y te confirmamos disponibilidad y entrega en Guayaquil. Sin adelantos.</p>
       </div>
 
-      <form class="cod" id="cod-form" novalidate>
-        <div class="row">
-          <label>Nombre completo
-            <input type="text" name="nombre" required placeholder="Ej. María López" autocomplete="name">
-          </label>
-          <label>Teléfono / WhatsApp
-            <input type="tel" name="telefono" required placeholder="09XXXXXXXX" inputmode="numeric" autocomplete="tel">
-          </label>
-        </div>
-
-        <div class="row">
-          <label>Ciudad
-            <input type="text" name="ciudad" required placeholder="Guayaquil" value="Guayaquil" autocomplete="address-level2">
-          </label>
-          <label>Sector
-            <input type="text" name="sector" required placeholder="Ej. Sauces 6" autocomplete="address-level3">
-          </label>
-        </div>
-
-        <label>Dirección exacta
-          <input type="text" name="direccion" required placeholder="Calle, número, referencia" autocomplete="street-address">
-        </label>
-
-        <fieldset class="packs">
-          <legend>Elige tu presentación</legend>
-          <label class="opt">
-            <input type="radio" name="pack" value="1 frasco · $24,99" checked>
-            <span><strong>1 frasco</strong> <em>$24,99</em></span>
-          </label>
-          <label class="opt">
-            <input type="radio" name="pack" value="2 frascos · $44,99 (ahorras $4,99)">
-            <span><strong>2 frascos</strong> <em>$44,99</em> <b>Ahorras $4,99</b></span>
-          </label>
-        </fieldset>
-
-        <button type="submit" class="cta" style="width:100%;border:0;cursor:pointer">
+      <div class="wa-panel">
+        <a class="cta wa-btn" data-wa data-value="24.99" data-pack="1 frasco · $24,99" href="https://wa.me/593995865586?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20de%20Hepatex%20y%20quiero%20pedir%201%20frasco%20por%20%2424%2C99%20(pago%20contra%20entrega)." data-text="Hola, vengo de la página de Hepatex y quiero pedir 1 frasco por $24,99 (pago contra entrega).">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7 1-.3.2-.5.1a6.6 6.6 0 0 1-1.9-1.2 7.2 7.2 0 0 1-1.3-1.7c-.1-.2 0-.4.1-.5l.4-.5a2 2 0 0 0 .3-.4.5.5 0 0 0 0-.5l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4 5.3 5.3 0 0 0 2.4.5 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg>
-          Confirmar pedido por WhatsApp
-        </button>
-        <p class="codnote">Al enviar se abre WhatsApp con tus datos listos para confirmar. No cobramos nada ahora.</p>
-      </form>
+          <span class="t">Pedir 1 frasco · $24,99<span class="s">Pago contra entrega</span></span>
+        </a>
+        <a class="cta wa-btn secondary" data-wa data-value="44.99" data-pack="2 frascos · $44,99 (ahorras $4,99)" href="https://wa.me/593995865586?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20de%20Hepatex%20y%20quiero%20la%20oferta%20de%202%20frascos%20por%20%2444%2C99%20(pago%20contra%20entrega)." data-text="Hola, vengo de la página de Hepatex y quiero la oferta de 2 frascos por $44,99 (pago contra entrega).">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7 1-.3.2-.5.1a6.6 6.6 0 0 1-1.9-1.2 7.2 7.2 0 0 1-1.3-1.7c-.1-.2 0-.4.1-.5l.4-.5a2 2 0 0 0 .3-.4.5.5 0 0 0 0-.5l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4 5.3 5.3 0 0 0 2.4.5 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg>
+          <span class="t">Pedir 2 frascos · $44,99<span class="s">Ahorras $4,99 · Pago contra entrega</span></span>
+        </a>
+        <p class="wa-note">Te responde una persona del equipo. Envío en Guayaquil, pagas cuando lo recibes.</p>
+      </div>
     </div>
   </section>
 
@@ -398,7 +359,7 @@
         <p>Hepatex líquido · Envío en Guayaquil · Pago al recibir · Guía de 21 días incluida.</p>
         <div class="price" style="justify-content:center;margin-bottom:6px"><strong style="color:#fff">$24,99</strong></div>
         <p class="offer" style="color:#33280f;margin-bottom:22px">2 por $44,99 · ahorras $4,99</p>
-        <a class="cta" data-wa data-text="Hola, vengo de la página de Hepatex y quiero consultar disponibilidad. Me interesa la oferta de 2 por $44,99." href="https://wa.me/593995865586">Consultar por WhatsApp</a>
+        <a class="cta" data-wa data-value="44.99" data-pack="2 frascos · $44,99 (ahorras $4,99)" data-text="Hola, vengo de la página de Hepatex y quiero consultar disponibilidad. Me interesa la oferta de 2 por $44,99." href="https://wa.me/593995865586">Consultar por WhatsApp</a>
       </div>
     </div>
   </section>
@@ -416,7 +377,7 @@
 
 <div class="sticky">
   <div class="p"><strong>$24,99</strong>2 por $44,99</div>
-  <a class="cta" href="#pedido">Pedir ahora</a>
+  <a class="cta" href="#pedido">Pedir por WhatsApp</a>
 </div>
 
 <script>
@@ -437,73 +398,23 @@
     var utc = params.get('utm_content');
     document.querySelectorAll('a[data-wa]').forEach(function(a){
       var base = a.getAttribute('data-text');
+      if (!base) return;
       var extra = utm ? ' (origen: ' + utm + (utc ? ' / ' + utc : '') + ')' : '';
       a.href = 'https://wa.me/593995865586?text=' + encodeURIComponent(base + extra);
+      a.target = '_blank';
+      a.rel = 'noopener';
       a.addEventListener('click', function(){
         if (window.fbq) {
           fbq('track', 'Contact');
-          fbq('track', 'Lead', {content_name: 'Hepatex', value: 24.99, currency: 'USD'});
-        }
-      });
-    });
-
-    var form = document.getElementById('cod-form');
-    if (form) {
-      form.addEventListener('submit', function(e){
-        e.preventDefault();
-        var f = form;
-        var data = {
-          nombre: (f.nombre.value || '').trim(),
-          telefono: (f.telefono.value || '').trim(),
-          ciudad: (f.ciudad.value || '').trim(),
-          sector: (f.sector.value || '').trim(),
-          direccion: (f.direccion.value || '').trim(),
-          pack: (f.querySelector('input[name=pack]:checked') || {}).value || '1 frasco · $24,99'
-        };
-
-        // Validacion minima
-        var faltan = [];
-        if (data.nombre.length < 3) faltan.push('nombre');
-        var tel = data.telefono.replace(/\D/g, '');
-        if (tel.length < 9) faltan.push('telefono');
-        if (data.sector.length < 2) faltan.push('sector');
-        if (data.direccion.length < 5) faltan.push('direccion');
-
-        if (faltan.length) {
-          var msg = 'Revisa estos datos: ' + faltan.join(', ');
-          var note = form.querySelector('.codnote');
-          note.textContent = msg;
-          note.style.color = '#B4634E';
-          note.style.fontWeight = '600';
-          form.querySelector('[name=' + faltan[0] + ']').focus();
-          return;
-        }
-
-        var total = data.pack.indexOf('44,99') > -1 ? 44.99 : 24.99;
-        var texto =
-          'Hola, quiero pedir Hepatex (contra entrega).\n\n' +
-          'Producto: Hepatex | Restauracion hepatica 60 ml\n' +
-          'Presentacion: ' + data.pack + '\n\n' +
-          'Nombre: ' + data.nombre + '\n' +
-          'Telefono: ' + data.telefono + '\n' +
-          'Ciudad: ' + data.ciudad + '\n' +
-          'Sector: ' + data.sector + '\n' +
-          'Direccion: ' + data.direccion + '\n\n' +
-          'Pago: contra entrega' +
-          (utm ? '\nOrigen: ' + utm + (utc ? ' / ' + utc : '') : '');
-
-        if (window.fbq) {
           fbq('track', 'Lead', {
-            content_name: 'Hepatex COD',
-            content_category: data.pack,
-            value: total,
+            content_name: 'Hepatex',
+            content_category: a.getAttribute('data-pack') || '',
+            value: parseFloat(a.getAttribute('data-value')) || 24.99,
             currency: 'USD'
           });
         }
-
-        window.open('https://wa.me/593995865586?text=' + encodeURIComponent(texto), '_blank');
       });
-    }
+    });
   })();
 </script>
 </body>
